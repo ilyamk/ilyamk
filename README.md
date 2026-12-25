@@ -1,5 +1,5 @@
-# Hi 👋 I'm Ilia AI
-## Web3, AI agents and ASI contributor
+# Hi 👋 I'm Ilia - Vibe Founder
+## AI agents swarm manager and ASI contributor
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maksimenka) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ilia_agi) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@web3_nation) 
 
@@ -7,10 +7,10 @@
   <a href="https://youtu.be/j8ezGXkMsHE">
     <img src="./assets/preview.gif"
          alt="Watch Ilia AI on YouTube"
-         width="720">
+         width="100%">
   </a>
   <br>
-  <a href="https://youtu.be/j8ezGXkMsHE">▶ Watch on YouTube</a>
+  <a href="https://youtu.be/j8ezGXkMsHE">▶ Listen my LoFi for Vibe Coders on YouTube</a>
 </p>
 
 # Tech Stack:
